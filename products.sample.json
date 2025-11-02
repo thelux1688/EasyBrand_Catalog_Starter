@@ -1,0 +1,55 @@
+[
+  {
+    "id": "chanel-vanity-case-black-gold",
+    "brand": "Chanel",
+    "name": "Vanity Case Black Caviar with Gold Hardware",
+    "price": "สอบถาม",
+    "status": "Top Quality – งานสั่งตัดพิเศษ",
+    "images": [
+      "images/placeholder.jpg"
+    ],
+    "badges": [
+      "ฮิต",
+      "พร้อมส่ง กทม. 1 ชม."
+    ],
+    "seo": {
+      "title": "Chanel Vanity Case หนังแท้ อะไหล่ทอง | Easy Brand Name",
+      "description": "Vanity Case หนังแท้ งานสั่งตัดพิเศษ ดีเทลเทียบแท้ทุกจุด ส่งด่วน กทม. 1 ชม. ติดต่อสั่งซื้อทาง LINE OA.",
+      "keywords": "Chanel, Vanity Case, กระเป๋าแบรนด์เนม, Top Quality, งานสั่งตัด"
+    }
+  },
+  {
+    "id": "hermes-kelly-25-sellier-etope-ghw",
+    "brand": "Hermès",
+    "name": "Kelly 25 Sellier Epsom Etoupe GHW",
+    "price": "สอบถาม",
+    "status": "Collectors Grade",
+    "images": [
+      "images/placeholder.jpg"
+    ],
+    "badges": [
+      "Pre-Order"
+    ],
+    "seo": {
+      "title": "Hermès Kelly 25 Sellier Etoupe GHW | Easy Brand Name",
+      "description": "งานระดับ Collectors Grade หนัง Epsom โครงสวย เนี้ยบ ถือแล้วดูแพงทุกองศา ติดต่อ LINE OA เพื่อเช็คสต็อก.",
+      "keywords": "Hermes, Kelly 25, Etoupe, กระเป๋าแบรนด์เนม"
+    }
+  },
+  {
+    "id": "louis-vuitton-neverfull-mm-monogram",
+    "brand": "Louis Vuitton",
+    "name": "Neverfull MM Monogram",
+    "price": "สอบถาม",
+    "status": "Top Quality",
+    "images": [
+      "images/placeholder.jpg"
+    ],
+    "badges": [],
+    "seo": {
+      "title": "Louis Vuitton Neverfull MM Monogram | Easy Brand Name",
+      "description": "กระเป๋าใบดัง ใช้งานทุกวัน หนังสวย งานคุณภาพ ติดต่อสั่งซื้อใน LINE.",
+      "keywords": "Louis Vuitton, Neverfull, Monogram"
+    }
+  }
+]

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns='http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>https://example.com/index.html</loc><lastmod>2025-11-01</lastmod></url>
+<url><loc>https://example.com/catalog.html</loc><lastmod>2025-11-01</lastmod></url>
+<url><loc>https://example.com/about.html</loc><lastmod>2025-11-01</lastmod></url>
+<url><loc>https://example.com/product.html?pid=chanel-vanity-case-black-gold</loc><lastmod>2025-11-01</lastmod></url>
+<url><loc>https://example.com/product.html?pid=hermes-kelly-25-sellier-etope-ghw</loc><lastmod>2025-11-01</lastmod></url>
+<url><loc>https://example.com/product.html?pid=louis-vuitton-neverfull-mm-monogram</loc><lastmod>2025-11-01</lastmod></url>
+</urlset>
